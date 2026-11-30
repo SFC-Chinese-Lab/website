@@ -38,8 +38,23 @@ nav p {
   overflow-wrap: anywhere;
 }
 
+.column-content :lang(zh-Hans) {
+  font-family: "Noto Sans SC", "Noto Sans CJK SC", "Source Han Sans SC",
+    "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+.column-list .column-author {
+  display: inline-block;
+  margin-inline-start: 0.25em;
+  color: #495057;
+}
+
 .column-article {
   max-width: 54rem;
+}
+
+.column-article #original-heading {
+  font-family: var(--bs-font-sans-serif);
 }
 
 .column-article h1 {
