@@ -79,6 +79,7 @@ If you run into technical issues, ask a knowledgeable colleague, contact the ITC
 - If multiple articles are published on the same date, use `yyyymmdd_1.html`, `yyyymmdd_2.html`, etc. (underscore separator, not hyphen).
 - To make images inside an article scale responsively to the article width, add `class="container-fluid"` to the `<img>` element.
 - PDFs and supplementary images for news articles go in the appropriate subdirectory under `news_upload/` (see directory structure below).
+- Deployment exception (December 2026): photos and the thumbnail for the November 2026 gyoza party report (`news/2026/20261207.html`) are stored in `upload/gyoza_2026f/` because student editors cannot write to the server's `news_img/2026/` and `news_upload/gyoza/` directories. Keep the article, homepage, and news-index image paths consistent when updating these files.
 
 ## Updating Columns (コラム) — Added November 2026
 
